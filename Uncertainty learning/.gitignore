@@ -1,0 +1,24 @@
+# Patient data / model outputs — never commit
+data
+experiments
+*.csv
+*.pkl
+*.npz
+*.pt
+*.pth
+*.png
+*.out
+*.err
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Claude: per-machine/personal settings
+.claude/settings.local.json
+
+# Claude Code notes: never part of a release
+CLAUDE.md
+.claude/
