@@ -1,0 +1,28 @@
+# No data, model weights or results in this repository.
+data
+runs
+*.csv
+*.xlsx
+*.xls
+*.jpg
+*.jpeg
+*.png
+*.dcm
+*.pt
+*.pth
+*.safetensors
+*.out
+*.err
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Claude Code notes: never part of a release
+CLAUDE.md
+.claude/
+
+# Cluster-specific: never part of a release
+scripts/slurm/
