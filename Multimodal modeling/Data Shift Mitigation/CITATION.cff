@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite the VIC-Adaptor paper."
+title: "VIC-Adaptor"
+type: software
+version: 0.2.0
+authors:
+  - family-names: Gong
+    given-names: Zhiwei
+  - family-names: Arefan
+    given-names: Dooman
+  - family-names: Berg
+    given-names: Wendie A.
+  - family-names: Wu
+    given-names: Shandong
+preferred-citation:
+  type: conference-paper
+  title: "An Unsupervised Domain Adaptation Method to Enhance Diagnostic Model Resilience on Heterogeneous Medical Imaging Data"
+  authors:
+    - family-names: Gong
+      given-names: Zhiwei
+    - family-names: Arefan
+      given-names: Dooman
+    - family-names: Berg
+      given-names: Wendie A.
+    - family-names: Wu
+      given-names: Shandong
+  collection-title: "2025 IEEE 7th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA)"
+  publisher:
+    name: IEEE
+  year: 2025
+  start: 545
+  end: 550
+  doi: 10.1109/TPS-ISA67132.2025.00066

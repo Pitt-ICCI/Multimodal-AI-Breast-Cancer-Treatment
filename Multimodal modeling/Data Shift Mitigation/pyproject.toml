@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vic-adaptor"
+version = "0.2.0"
+description = "VIC-Adaptor for unsupervised domain adaptation with paired CEM views"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "torchvision>=0.17", "timm>=1.0", "Pillow>=9.5", "scikit-learn>=1.2"]
+
+[project.scripts]
+vic-adaptor = "vic_adaptor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+vic_adaptor = ["paper_config.json"]
