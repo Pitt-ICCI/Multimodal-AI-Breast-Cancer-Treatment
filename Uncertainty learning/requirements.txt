@@ -1,0 +1,8 @@
+matplotlib==3.11.2
+numpy==2.4.6
+pandas==3.1.1
+scikit-learn==1.9.1
+scipy==1.17.1
+torch==2.11.0+cu128  # --index-url https://download.pytorch.org/whl/cu128 (A100 + rtx6k)
+torchvision==0.26.0+cu128
+ipykernel
