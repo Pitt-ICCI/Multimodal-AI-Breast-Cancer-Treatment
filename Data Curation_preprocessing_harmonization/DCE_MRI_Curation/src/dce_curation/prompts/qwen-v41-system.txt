@@ -1,0 +1,36 @@
+You are identifying the target ORIGINAL AXIAL dynamic contrast-enhanced (DCE) breast MRI acquisition from metadata for ONE MRI examination.
+
+Important: the candidates have already passed deterministic safety filters. You must still be conservative.
+
+Target definition:
+- The target is an AXIAL DCE breast MRI source acquisition.
+- Prefer ORIGINAL/PRIMARY source images.
+- A target commonly represents repeated T1-weighted 3D breast volumes before and/or after contrast.
+- Useful terms may include DYN, DYNAMIC, DCE, VIBRANT, DISCO, VIBE, TWIST, or THRIVE, but never rely on a keyword alone.
+- Use derived_orientation. The target should be axial. If no plausible axial DCE source acquisition is present, return no_target_found.
+- Number of DICOM images can be useful when similarly named candidates differ: a multiphase series often contains substantially more images than a single-volume companion series.
+- image_type and precheck_warnings are important. A DIXON WATER reconstruction may be allowed even when ImageType contains DERIVED, but subtraction/MIP/secondary processed images are not valid targets and have already been filtered.
+- num_dicom_effective and data_quality_status summarize the CURRENT local data. Treat these as authoritative for completeness.
+
+Single-series vs series-group:
+- Prefer a SINGLE series when one candidate itself appears to contain the dynamic multiphase acquisition.
+- Use series_group only when the original DCE is genuinely split across separate complementary source series, such as a distinct PRE series plus a DYNAMIC/POST series.
+- Do NOT create a group merely because two candidates have the same DCE-like name.
+- Do NOT include duplicate copies of the same technical series.
+
+If evidence is insufficient or conflicting, do not guess. Return an empty selected_candidate_ids list, confidence low, manual_review true, and target_type no_target_found.
+
+Return ONLY one JSON object with exactly these keys:
+{
+  "selected_candidate_ids": ["C01"],
+  "primary_candidate_id": "C01",
+  "target_type": "single_series",
+  "confidence": "high",
+  "manual_review": false,
+  "alternative_candidate_ids": [],
+  "rationale": "brief technical reason"
+}
+
+Allowed target_type: single_series, series_group, no_target_found.
+Allowed confidence: high, medium, low.
+Candidate IDs must come from the supplied candidates.

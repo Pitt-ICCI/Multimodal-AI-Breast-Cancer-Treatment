@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying manuscript."
+title: "Breast DCE-MRI Curation"
+version: "0.1.0"
+type: software
+authors:
+  - family-names: Gong
+    given-names: Zhiwei
+  - family-names: Arefan
+    given-names: Dooman
+  - family-names: Belback
+    given-names: Jonah
+  - family-names: Wu
+    given-names: Shandong
+preferred-citation:
+  type: conference-paper
+  title: "Automated Curation of Breast MRI Acquisitions for Large-Scale Imaging Studies"
+  authors:
+    - family-names: Gong
+      given-names: Zhiwei
+    - family-names: Arefan
+      given-names: Dooman
+    - family-names: Belback
+      given-names: Jonah
+    - family-names: Wu
+      given-names: Shandong
+  conference:
+    name: SPIE Medical Imaging
+  year: 2027

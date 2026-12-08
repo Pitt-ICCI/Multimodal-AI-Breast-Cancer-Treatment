@@ -1,0 +1,3 @@
+profile: duke
+workers: 4
+device: cuda

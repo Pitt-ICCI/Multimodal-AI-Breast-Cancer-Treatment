@@ -1,0 +1,3 @@
+profile: generic
+workers: 4
+device: cuda

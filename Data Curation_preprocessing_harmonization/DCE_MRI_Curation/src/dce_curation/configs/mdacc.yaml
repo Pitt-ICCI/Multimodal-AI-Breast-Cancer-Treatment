@@ -1,0 +1,3 @@
+profile: mdacc
+workers: 4
+device: cuda

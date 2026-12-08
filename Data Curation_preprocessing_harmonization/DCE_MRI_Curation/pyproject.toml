@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dce-mri-curation"
+version = "0.1.0"
+description = "Header-only breast DCE-MRI acquisition selection and temporal phase labeling"
+readme = "README.md"
+requires-python = ">=3.9,<3.13"
+dependencies = [
+  "numpy==1.26.4", "pandas==2.2.3", "pydicom==2.4.4", "openpyxl==3.1.5",
+  "tqdm==4.67.1", "PyYAML>=6,<7",
+]
+
+[project.optional-dependencies]
+llm = ["transformers==4.48.0", "accelerate==1.2.1", "huggingface-hub==0.27.1", "torch==2.8.0"]
+
+[project.scripts]
+dce-curation = "dce_curation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dce_curation = ["prompts/*.txt", "configs/*.yaml"]

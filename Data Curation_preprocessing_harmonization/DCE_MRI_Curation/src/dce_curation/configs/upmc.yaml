@@ -1,0 +1,3 @@
+profile: upmc
+workers: 4
+device: cuda
