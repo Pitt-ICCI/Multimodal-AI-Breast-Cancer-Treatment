@@ -1,0 +1,22 @@
+{
+  "training": {
+    "backbone": "deit_tiny_patch16_224.fb_in1k",
+    "image_size": 224,
+    "epochs": 30,
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "rotation_degrees": 10,
+    "model_seed": 0,
+    "pretrained": true
+  },
+  "profiles": {
+    "full": {"optimizer": "adam", "schedule": "step", "weight_decay": 0.0, "balanced": false},
+    "roi": {"optimizer": "adamw", "schedule": "cosine", "weight_decay": 0.0001, "balanced": true}
+  },
+  "experiments": {
+    "le_full": {"profile": "full", "columns": ["le_full_cc", "le_full_mlo"]},
+    "le_roi": {"profile": "roi", "columns": ["le_roi_cc", "le_roi_mlo"]},
+    "des_full": {"profile": "full", "columns": ["des_full_cc", "des_full_mlo"]},
+    "des_roi": {"profile": "roi", "columns": ["des_roi_cc", "des_roi_mlo"]}
+  }
+}

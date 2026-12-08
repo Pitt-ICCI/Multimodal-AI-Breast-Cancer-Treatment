@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite the SPIE lesion localization paper."
+title: "SPIE CEM lesion ROI localization"
+type: software
+version: 0.1.0
+authors: &authors
+  - family-names: Gong
+    given-names: Zhiwei
+  - family-names: Arefan
+    given-names: Dooman
+  - family-names: Berg
+    given-names: Wendie A.
+  - family-names: Wu
+    given-names: Shandong
+preferred-citation:
+  type: conference-paper
+  title: "Automated and annotation-free localization of lesions in mammography using clinical descriptors"
+  authors: *authors
+  collection-title: "Proceedings of SPIE"
+  volume: 13930
+  start: 139300U
+  publisher:
+    name: SPIE
+  year: 2026
+  url: https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202602276792897526

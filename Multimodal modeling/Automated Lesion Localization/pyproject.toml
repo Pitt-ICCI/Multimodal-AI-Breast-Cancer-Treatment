@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spie-cem-roi"
+version = "0.1.0"
+description = "Descriptor-based lesion ROI localization and dual-view CEM classification"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "torchvision>=0.17", "timm>=1.0", "Pillow>=9.5", "scikit-learn>=1.2"]
+
+[project.scripts]
+spie-cem-roi = "spie_cem_roi.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+spie_cem_roi = ["paper_config.json"]
