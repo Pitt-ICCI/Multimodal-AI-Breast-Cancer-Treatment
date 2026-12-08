@@ -2,7 +2,7 @@
 Yang Ye, Zhiwei Gong, Zhengbo Zhou, Dooman Arefan, Margarita Zuley, Shandong Wu, Medical Vision-Language Models for Multimodal Breast Cancer Diagnosis on Contrast Enhanced Mammography, SPIE Medical Imaging – Imaging Informatics, Feb. 15-19, 2026, Vancouver, Canada (Oral presentation) [[Proceeding Record](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13930/139300B/Medical-visionlanguage-models-for-multimodal-breast-cancer-diagnosis-on-contrastenhanced/10.1117/12.3087787.full)]
 
 ## Overview
-This project explores multimodal benign–malignant breast lesion classification on the CDD-CESM dataset. Frozen PMC-CLIP encoders extract features from mammography images (low-energy or subtracted images) and text descriptions generated from structured radiology annotations. The image and text features are concatenated and used to train a lightweight multilayer perceptron (MLP) classifier. The study compares this supervised approach with zero-shot PMC-CLIP classification.
+This project explores multimodal benign-malignant breast lesion classification on the CDD-CESM dataset. Frozen PMC-CLIP encoders extract features from mammography images (low-energy or subtracted images) and text descriptions generated from structured radiology annotations. The image and text features are concatenated and used to train a lightweight multilayer perceptron (MLP) classifier. The study compares this supervised approach with zero-shot PMC-CLIP classification.
 
 ## Current Files
 | File | Description |
