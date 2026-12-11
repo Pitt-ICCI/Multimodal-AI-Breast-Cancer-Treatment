@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "breast-mri-precontrast-only"
+version = "0.1.0"
+description = "Precontrast-only Pix2PixHD breast MRI synthesis research code"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["torch>=2.6,<3", "numpy>=1.26,<3", "Pillow>=10,<13"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "build>=1.2"]
+
+[project.scripts]
+breast-mri-infer = "breast_mri.infer:main"
+breast-mri-train = "breast_mri.train:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
