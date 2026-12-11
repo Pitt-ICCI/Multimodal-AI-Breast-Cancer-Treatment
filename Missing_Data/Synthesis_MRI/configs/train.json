@@ -1,0 +1,27 @@
+{
+  "model": {
+    "image_size": 512,
+    "n_gf": 64,
+    "n_df": 64,
+    "n_downsample": 4,
+    "n_residual": 9,
+    "norm_type": "InstanceNorm2d",
+    "padding_type": "reflection",
+    "n_D": 2
+  },
+  "training": {
+    "epochs": 100,
+    "batch_size": 1,
+    "learning_rate": 0.0002,
+    "beta1": 0.5,
+    "beta2": 0.999,
+    "lambda_feature": 10.0,
+    "lambda_l1": 0.0,
+    "lambda_tumor": 0.0,
+    "lambda_bpe": 0.0,
+    "lambda_breast": 0.0,
+    "decay_start": 100,
+    "seed": 42,
+    "workers": 0
+  }
+}
